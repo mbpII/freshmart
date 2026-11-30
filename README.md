@@ -54,7 +54,7 @@ Receiving stock, selling and adjusting each write a row to `transactions` with i
 - **Multi-store is scoped down.** Every store-level call carries its `storeId`, and the store picker stands in for real roles until auth lands. [The ADR](freshmart/docs/adr-epic06-multistore-downscope.md) has the reasoning.
 - **Deleting a product archives it** for that store only. The catalog row stays.
 - **Not built from the plan yet:** suggested discounts for expiring food, sales velocity (the product page shows a placeholder) and reporting.
-- **No automated tests yet.** The checks are `mvn clean compile`, `npm run lint` and `npm run build`.
+- **Tests are thin.** `mvn test` covers sale pricing and the product mapping. The web app has none, so its checks are `npm run lint` and `npm run build`.
 
 ## Repo layout
 

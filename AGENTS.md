@@ -12,7 +12,7 @@
 
 ## Fast verification
 - Web has no test script; validate with `npm run lint` and `npm run build`.
-- API includes test deps but no `src/test` suite currently; use `mvn clean compile` as the sanity check.
+- API: `mvn test` runs the JUnit tests (sale pricing and product mapping); `mvn clean compile` is the quick sanity check.
 
 ## Backend constraints
 - `spring.jpa.hibernate.ddl-auto=validate`; DB shape changes must go through Flyway SQL migrations in `freshmart/api/src/main/resources/db/migration`.
